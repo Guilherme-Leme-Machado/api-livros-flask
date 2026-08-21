@@ -46,7 +46,7 @@ A API permite cadastrar, consultar, atualizar e remover livros, além de control
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Guilherme-Leme-Machado/api-livros-flask.git
 cd api-livros-flask
 ```
 
@@ -61,7 +61,7 @@ python -m venv venv
 No Windows:
 
 ```bash
-venv\Scripts\activate
+.\venv\Scripts\Activate.ps1
 ```
 
 ### 4. Instale as dependências
@@ -84,14 +84,16 @@ http://127.0.0.1:5000
 
 ## Estrutura do projeto
 
+```text
 api-livros-flask/
+├── .gitignore
+├── README.md
+├── requirements.txt
 ├── api_livros.py
 ├── abrir_arquivo.py
 ├── validar_livro.py
-├── livros.json
-├── requirements.txt
-├── .gitignore
-└── README.md
+└── livros.json
+```
 
 ## Objetivo
 
