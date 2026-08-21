@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "disponivel": true,
+        "autor": "JRR Tolkien",
+        "titulo": "O Senhor dos Aneis - A Sociedade do Anel"
+    },
+    {
+        "id": 2,
+        "disponivel": true,
+        "autor": "JRR Tolkien",
+        "titulo": "O Senhor dos Aneis - As Duas Torres"
+    },
+    {
+        "id": 3,
+        "disponivel": true,
+        "autor": "JRR Tolkien",
+        "titulo": "O Senhor dos Aneis - O Retorno do Rei"
+    },
+    {
+        "id": 4,
+        "disponivel": true,
+        "autor": "JK Rowling",
+        "titulo": "Harry Potter - A Pedra Filosofal"
+    },
+    {
+        "id": 5,
+        "disponivel": true,
+        "autor": "JK Rowling",
+        "titulo": "Harry Potter - A Camara Secreta"
+    },
+    {
+        "id": 6,
+        "disponivel": true,
+        "autor": "JK Rowling",
+        "titulo": "O Calice de Fogo"
+    }
+]
